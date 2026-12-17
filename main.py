@@ -12,6 +12,8 @@ from pathlib import Path
 # traffic claim, so the satnav's exact 8:10 route to a named Swindon
 # wedding puts the reader at a scene instantly. The second clause
 # undercuts it: cake first, then Brenda was not even our bride.
+# Revision: kept at 91 chars so the artifact stays lean for the
+# byte tie-break while every specific survives the cut.
 ENTRY = "Sorry, my 8:10 satnav took me to a wedding in Swindon. Lovely cake, but Brenda wasn't ours."
 
 
